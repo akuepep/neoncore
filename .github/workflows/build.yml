@@ -19,3 +19,4 @@ jobs:
         with:
           name: NeonCore-APK
           path: project/app/build/outputs/apk/debug/*.apk
+        
